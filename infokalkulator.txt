@@ -1,0 +1,6 @@
+Nama      : Kalkulator Tugas UAS Pemrograman Lanjut
+Versi     : 1.0
+Developer : Ayu Nofitasari
+NPM       : 23183207013
+Tahun	  : 2026
+Deskripsi : Aplikasi Kalkulator Sederhana
